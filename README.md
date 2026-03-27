@@ -122,14 +122,17 @@ The platform was developed by a single engineer (civil + software) using Claude 
 
 ## Screenshots
 
-> Screenshots coming soon. Open `index.html` to see the full platform.
-
-<!--
+### Dashboard — Executive Overview
 ![Dashboard](screenshots/dashboard.png)
-![S-Curve](screenshots/s-curve.png)
-![Gantt](screenshots/gantt.png)
-![BIM Viewer](screenshots/bim.png)
--->
+
+### Progress Tracking — S-Curve & EVM
+![S-Curve](screenshots/avance-scurve.png)
+
+### Schedule — Gantt Chart
+![Gantt](screenshots/cronograma-gantt.png)
+
+### Daily Log — Voice-Enabled Field Reports
+![Daily Log](screenshots/daily-log.png)
 
 ## About DG Ingenieria
 
